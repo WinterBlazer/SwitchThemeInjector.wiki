@@ -1,4 +1,4 @@
-# Dumping Files
+
 This guide explains how to obtain the files needed to make custom themes from your own switch.
 
 ## Tools you'll need
